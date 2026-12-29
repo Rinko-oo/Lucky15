@@ -113,5 +113,6 @@ Hours spent: ~3
 # December 29 - The Return
 - It's been a bit since I touched on this little project hahaha been busy with school and stuff
 - Updated BOM to current prices (welcome deal died on the switches D:)
+![image.png](https://cdn.hackclub.com/01a2c07c-5588-76ac-b535-4d12d2cbdcc7/image.png)
 - Decided to 3D print keycaps to save money and to match the case appearance
 - Will cover the rest out of pocket if the $50 isn't enough but my BOM is in CAD so it should be fine
