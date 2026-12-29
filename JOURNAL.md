@@ -109,3 +109,9 @@ Hours spent: ~1.5
 - Updated BOM as the prices on Aliexpress fluctuate for some reason
 
 Hours spent: ~3
+
+# December 29 - The Return
+- It's been a bit since I touched on this little project hahaha been busy with school and stuff
+- Updated BOM to current prices (welcome deal died on the switches D:)
+- Decided to 3D print keycaps to save money and to match the case appearance
+- Will cover the rest out of pocket if the $50 isn't enough but my BOM is in CAD so it should be fine
